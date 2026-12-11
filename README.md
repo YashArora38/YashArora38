@@ -1,8 +1,7 @@
 <h1 align="center">Yash Arora</h1>
 <p align="center">AI/ML Student · Backend Engineering · Learning by Building</p>
 <p align="center">
-  <img src="developer.gif" width="48%" alt="Animated 3D developer workspace" />
-  <img src="ai-assistant.gif" width="48%" alt="Animated 3D developer and AI collaboration" />
+  <img src="./backend-stack.gif" width="552" alt="Animated laptop and programming languages" />
 </p>
 
 <p align="center">
