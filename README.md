@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yash-arora-47a09b2ab/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/yashpseudo/">LeetCode</a> &nbsp;·&nbsp;
   <a href="https://github.com/YashArora38?tab=repositories">Repositories</a>
 </p>
 
